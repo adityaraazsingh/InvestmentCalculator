@@ -1,0 +1,70 @@
+form {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.75rem;
+  background: rgba(229, 249, 228, 0.95);
+  border-radius: 1.25rem;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(69, 129, 83, 0.18);
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.input-group p,
+form > p {
+  margin: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  color: #214921;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(84, 144, 98, 0.45);
+  border-radius: 0.9rem;
+  background: #f3fbf1;
+  color: #163116;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #347b42;
+  box-shadow: 0 0 0 4px rgba(52, 123, 66, 0.14);
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+  padding: 1rem 1.6rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2b6a33, #4a9950);
+  color: #f7fff7;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(46, 105, 44, 0.28);
+}
+
+button:active {
+  transform: translateY(0);
+}

@@ -1,0 +1,24 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #1f5c2c, #3a8a53);
+  color: #f4fbf4;
+  padding: 1.25rem 1.75rem;
+  border-radius: 1rem;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}
+
+header img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.15));
+}
+
+header h1 {
+  font-size: 1.7rem;
+  margin: 0;
+  letter-spacing: 0.04em;
+}
